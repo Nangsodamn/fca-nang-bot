@@ -1,0 +1,5 @@
+node_modules/
+biar-fca/node_modules/
+*.png
+appstate.json
+.env
